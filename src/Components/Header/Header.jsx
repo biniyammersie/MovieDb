@@ -88,8 +88,8 @@ const Header = () => {
             </button>
             {IsProfileOpen && (
               <div className={styles.ProfileMenu}>
-                <Link className={styles.ProfileMenuItem}> Account </Link>
-                <Link className={styles.ProfileMenuItem}> help center </Link>
+                <Link to="/" className={styles.ProfileMenuItem}>Account</Link>
+                <Link to="/" className={styles.ProfileMenuItem}>help center</Link>
                 <hr className={styles.ProfileMenuDivider} />
                 <button className={styles.ProfileMenuItem}> sign out </button>
               </div>
