@@ -62,7 +62,7 @@ const Header = () => {
             {IsSearchOpen && (
               <input
                 type="text"
-                placeholder="movie title"
+                placeholder="Movie title"
                 className={styles.searchInput}
               />
             )}
