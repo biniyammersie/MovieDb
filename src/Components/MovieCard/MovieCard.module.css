@@ -94,8 +94,8 @@ align-items: center;
 margin-left: auto;
 justify-content: center;
 transition:
-        back-ground 0.2s ease,
-        border-color 0.3s ease
+        background 0.2s ease,
+        border-color 0.3s ease;
 
 }
 .CircleButtonSmall:hover {
