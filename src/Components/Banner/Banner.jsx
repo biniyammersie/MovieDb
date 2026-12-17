@@ -55,12 +55,12 @@ function truncate(str, n) {
         </h1>
         <div className={styles.buttoncontainer}>
           <button className={styles.button}>
-            <Play size={20} />
+            <Play size={30} />
             Play
           </button>
           <button className={styles.button}>
             {" "}
-            <Info size={20} />
+            <Info size={30} />
             My List
           </button>
         </div>
