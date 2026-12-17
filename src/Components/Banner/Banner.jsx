@@ -33,7 +33,9 @@ function truncate(str, n) {
       className={styles.banner}
       style={{
         backgroundSize: "cover",
-        backgroundImage: `url("${BANNER_BASE}${bannerImage?.backdrop_path}")`,
+        backgroundImage: bannerImage?.backdrop_path
+          ? `url("${BANNER_BASE}${bannerImage.backdrop_path}")`
+          : undefined,
       }}
     >
       <div className={styles.contents}>
