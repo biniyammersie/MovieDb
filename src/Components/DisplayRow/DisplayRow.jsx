@@ -18,11 +18,6 @@ function DisplayRow() {
     documentaries: [],
   });
 
-  // Fetch movies when the component first mounts
-  useEffect(() => {
-    fetchmovies();
-  }, []);
-
   // Fetch all eight movie categories
   const fetchmovies = async () => {
     try {
@@ -61,6 +56,11 @@ function DisplayRow() {
       console.error("Error fetching movies:", error);
     }
   };
+
+  // Fetch movies when the component first mounts
+  useEffect(() => {
+    fetchmovies();
+  }, []);
 
   return (
     <div className={styles.mainwrapper}>
