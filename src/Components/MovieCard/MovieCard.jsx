@@ -7,13 +7,14 @@ import { IoIosArrowDropdownCircle } from "react-icons/io";
 const IMAGE_BASE = "https://image.tmdb.org/t/p/w500";
 function MovieCard({ Movie }) {
   let genres = ["Adventure", "Action", "Thriller"];
+  const imagePath = Movie?.poster_path || Movie?.backdrop_path;
   return (
     <div className={styles.carrdwrapper}>
       {/* poster img */}
       <img
         className={styles.Poster}
-        src={`${IMAGE_BASE}${Movie?.poster_path}`}
-        alt="poster img"
+        src={`${IMAGE_BASE}${imagePath}`}
+        alt={Movie?.title || Movie?.name || "poster img"}
       />
 
       {/* hover card */}
@@ -22,8 +23,8 @@ function MovieCard({ Movie }) {
 
         <img
           className={styles.Hoverimg}
-          src={`${IMAGE_BASE}${Movie?.poster_path}`}
-          alt="Hover img"
+          src={`${IMAGE_BASE}${imagePath}`}
+          alt={Movie?.title || Movie?.name || "Hover img"}
         />
 
         {/* badge */}

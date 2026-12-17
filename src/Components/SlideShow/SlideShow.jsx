@@ -27,7 +27,7 @@ function SlideShow({ title, Movies }) {
             1280: { slidesPerView: 5.2, spaceBetween: 20 },
           }}
         >
-          {Movies?.map((movie) => (
+          {Movies?.filter((movie) => movie?.poster_path || movie?.backdrop_path).map((movie) => (
             <SwiperSlide key={movie.id}>
               <MovieCard Movie={movie} />
             </SwiperSlide>
