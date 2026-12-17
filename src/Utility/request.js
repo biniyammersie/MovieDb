@@ -1,5 +1,3 @@
-import { Import } from "lucide-react";
-
 // const API_KEY = "02bf8545ed05b0021c42a0adf97ae765";
 //const API_KEY = import.meta.env.VITE_TMDB_API_KEY;
 const API_KEY = import.meta.env.VITE_TMDB_API_KEY;
