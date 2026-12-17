@@ -28,7 +28,7 @@
     background: #111;
     border-radius: 8px;
     overflow: visible;
-    box-shadow: 0pz 20px 40px rgba(0, 0, 0, 0.8);
+    box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.8);
     /* hidden by default */
     opacity: 0;
     visibility: hidden;
@@ -41,7 +41,6 @@
     backface-visibility: hidden;
     pointer-events: none;
     z-index: 999999;
-    ;
 }
 .carrdwrapper:hover .HoverCard{
     opacity: 1;
