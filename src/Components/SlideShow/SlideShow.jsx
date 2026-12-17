@@ -19,6 +19,13 @@ function SlideShow({ title, Movies }) {
           navigation
           spaceBetween={20}
           slidesPerView={5.2}
+          breakpoints={{
+            320: { slidesPerView: 1.5, spaceBetween: 12 },
+            480: { slidesPerView: 2.2, spaceBetween: 14 },
+            768: { slidesPerView: 3.3, spaceBetween: 16 },
+            1024: { slidesPerView: 4.5, spaceBetween: 18 },
+            1280: { slidesPerView: 5.2, spaceBetween: 20 },
+          }}
         >
           {Movies?.map((movie) => (
             <SwiperSlide key={movie.id}>
