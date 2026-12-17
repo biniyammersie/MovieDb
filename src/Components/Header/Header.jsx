@@ -24,10 +24,6 @@ const Header = () => {
   };
 }, []);
 
-
-
-
-
   return (
     <header className={`${styles.header} ${IsScrolled ? styles.scrolled : ""}`}>
       <div className={styles.container}>
