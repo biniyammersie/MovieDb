@@ -8,13 +8,14 @@
     z-index: 1;
 }
 .Poster{
-    width: 227px;
+    width: 100%;
     height: 128px;
     object-fit: cover;
     border-radius: 6px;
     transition: transform 0.3s ease;
     position: relative;
     z-index: 2;
+    display: block;
 }
 .HoverCard{
     position: absolute;
