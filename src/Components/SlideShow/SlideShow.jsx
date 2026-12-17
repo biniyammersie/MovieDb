@@ -13,7 +13,7 @@ function SlideShow({ title, Movies }) {
     <div className={styles.title}>
       <h2>{title}</h2>
 
-      <div className={styles.row}>
+      <div className={styles.Row}>
         <Swiper
           modules={[Navigation]}
           navigation
