@@ -42,6 +42,9 @@
     pointer-events: none;
     z-index: 999999;
 }
+.carrdwrapper:hover{
+    z-index: 1000;
+}
 .carrdwrapper:hover .HoverCard{
     opacity: 1;
     visibility: visible;
