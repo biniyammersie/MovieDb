@@ -91,7 +91,7 @@ const Header = () => {
                 <Link to="/" className={styles.ProfileMenuItem}>Account</Link>
                 <Link to="/" className={styles.ProfileMenuItem}>help center</Link>
                 <hr className={styles.ProfileMenuDivider} />
-                <button className={styles.ProfileMenuItem}> sign out </button>
+                <button className={styles.ProfileMenuItem}>Sign out</button>
               </div>
             )}
           </div>
