@@ -1,0 +1,243 @@
+.overlay {
+  position: fixed;
+  top: 68px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1500;
+  background: rgba(15, 15, 15, 0.96);
+  backdrop-filter: blur(10px);
+  overflow-y: auto;
+  padding: 24px 4% 48px;
+  color: #fff;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.topBar {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.inputWrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  background: #222;
+  border: 1px solid #444;
+  border-radius: 8px;
+  padding: 0 14px;
+  gap: 10px;
+}
+
+.inputWrap:focus-within {
+  border-color: #e50914;
+}
+
+.aiIcon {
+  color: #e50914;
+  flex-shrink: 0;
+}
+
+.input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 1rem;
+  padding: 12px 0;
+}
+
+.clearBtn,
+.closeOverlayBtn {
+  background: transparent;
+  border: 1px solid #555;
+  color: #ddd;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.clearBtn {
+  border: none;
+  padding: 4px;
+  display: flex;
+}
+
+.closeOverlayBtn {
+  padding: 10px 16px;
+  font-weight: 600;
+}
+
+.closeOverlayBtn:hover {
+  border-color: #fff;
+  color: #fff;
+}
+
+.chipsRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.chipsLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.85rem;
+  color: #aaa;
+  margin-right: 4px;
+}
+
+.chip {
+  background: #262626;
+  color: #e5e5e5;
+  border: 1px solid #3a3a3a;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.chip:hover {
+  background: #e50914;
+  border-color: #e50914;
+  color: #fff;
+}
+
+.aiBanner {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(229, 9, 20, 0.14);
+  border: 1px solid rgba(229, 9, 20, 0.45);
+  color: #ffd7d9;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  margin-bottom: 20px;
+}
+
+.status {
+  color: #bbb;
+  font-size: 0.95rem;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 48px 16px;
+  color: #999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.posterWrap {
+  position: relative;
+  border-radius: 6px;
+  overflow: hidden;
+  cursor: pointer;
+  aspect-ratio: 2 / 3;
+  background: #222;
+}
+
+.posterWrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.posterWrap:hover img {
+  transform: scale(1.05);
+}
+
+.cardActions {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  display: flex;
+  gap: 6px;
+}
+
+.cardBtn {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  background: rgba(20, 20, 20, 0.85);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.cardBtn:hover {
+  background: #e50914;
+  border-color: #e50914;
+}
+
+.cardTitle {
+  font-size: 0.88rem;
+  color: #e5e5e5;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 768px) {
+  .overlay {
+    top: 58px;
+    padding: 16px 12px 36px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .topBar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .closeOverlayBtn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .input {
+    font-size: 0.92rem;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}
