@@ -1,6 +1,5 @@
-// const API_KEY = "02bf8545ed05b0021c42a0adf97ae765";
-//const API_KEY = import.meta.env.VITE_TMDB_API_KEY;
 const API_KEY = import.meta.env.VITE_TMDB_API_KEY;
+
 const requests = {
   fetchTrending: `/trending/all/week?api_key=${API_KEY}&language=en-US`,
   fetchNetflixOriginals: `/discover/tv?api_key=${API_KEY}&with_networks=213`,
@@ -10,6 +9,13 @@ const requests = {
   fetchHorrorMovies: `/discover/movie?api_key=${API_KEY}&with_genres=27`,
   fetchRomanceMovies: `/discover/movie?api_key=${API_KEY}&with_genres=10749`,
   fetchDocumentaries: `/discover/movie?api_key=${API_KEY}&with_genres=99`,
+  fetchPopularTV: `/tv/popular?api_key=${API_KEY}&language=en-US`,
+  fetchTopRatedTV: `/tv/top_rated?api_key=${API_KEY}&language=en-US`,
+  fetchUpcomingMovies: `/movie/upcoming?api_key=${API_KEY}&language=en-US`,
+  fetchSciFiMovies: `/discover/movie?api_key=${API_KEY}&with_genres=878`,
+  fetchKidsMovies: `/discover/movie?api_key=${API_KEY}&with_genres=16,10751&sort_by=popularity.desc`,
+  fetchKidsTV: `/discover/tv?api_key=${API_KEY}&with_genres=16,10751&sort_by=popularity.desc`,
 };
-export default requests;
 
+export { API_KEY };
+export default requests;
