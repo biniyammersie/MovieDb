@@ -1,5 +1,59 @@
-.mainwrapper{
- padding-left: 2%;
- background-color: black;
+.mainwrapper {
+  padding: 0 2% 28px;
+  background-color: black;
+}
 
+.skeletonSection {
+  margin-bottom: 28px;
+}
+
+.skeletonTitle {
+  width: 190px;
+  height: 22px;
+  border-radius: 4px;
+  margin-bottom: 14px;
+  background: linear-gradient(90deg, #1a1a1a 25%, #2a2a2a 50%, #1a1a1a 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+}
+
+.skeletonRow {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+
+.skeletonCard {
+  height: 128px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #1a1a1a 25%, #2a2a2a 50%, #1a1a1a 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .mainwrapper {
+    padding: 0 12px 20px;
+  }
+
+  .skeletonRow {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .skeletonRow {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
 }
