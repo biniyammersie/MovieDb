@@ -124,3 +124,53 @@ border-color: #777;
 .CircleButton:hover{
     transform: scale(1.05);
 }
+
+.RankBadge {
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    z-index: 4;
+    background: rgba(229, 9, 20, 0.92);
+    color: #fff;
+    border-radius: 4px;
+    padding: 3px 6px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+.RankTop {
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.RankNum {
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.ProgressTrack {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 0 0 6px 6px;
+    overflow: hidden;
+    z-index: 4;
+}
+
+.ProgressFill {
+    height: 100%;
+    background: #e50914;
+}
+
+@media (max-width: 768px), (hover: none) {
+    .HoverCard {
+        display: none;
+    }
+}

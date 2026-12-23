@@ -1,12 +1,15 @@
 import styles from "./Banner.module.css";
 import NetflixBanner from "../../assets/image/logo.png";
-import {Play, Info} from "lucide-react";
+import { Play, Plus, Check, Info } from "lucide-react";
 import { useEffect, useState } from "react";
-import{Movieinstance } from "../../Utility/Movieinstance.js"
-const BANNER_BASE= "https://image.tmdb.org/t/p/original/"
+import { Movieinstance } from "../../Utility/Movieinstance.js";
+const BANNER_BASE = "https://image.tmdb.org/t/p/original/";
 import requests from "../../Utility/request.js";
+import { useAppContext } from "../../Context/AppContext.jsx";
+
 function Banner() {
-const [bannerImage, setbannerImage] = useState({});
+  const [bannerImage, setbannerImage] = useState({});
+  const { openModal, isInMyList, toggleMyList } = useAppContext();
 
 useEffect(() => {
   async function fetchbannerimage() {
@@ -54,14 +57,26 @@ function truncate(str, n) {
           {truncate(bannerImage?.overview,120)}
         </h1>
         <div className={styles.buttoncontainer}>
-          <button className={styles.button}>
+          <button
+            className={styles.button}
+            onClick={() => openModal({ ...bannerImage, media_type: "tv" })}
+          >
             <Play size={30} />
             Play
           </button>
-          <button className={styles.button}>
-            {" "}
+          <button
+            className={styles.button}
+            onClick={() => toggleMyList({ ...bannerImage, media_type: "tv" })}
+          >
+            {isInMyList(bannerImage?.id) ? <Check size={30} /> : <Plus size={30} />}
+            {isInMyList(bannerImage?.id) ? "In My List" : "My List"}
+          </button>
+          <button
+            className={styles.button}
+            onClick={() => openModal({ ...bannerImage, media_type: "tv" })}
+          >
             <Info size={30} />
-            My List
+            More Info
           </button>
         </div>
         {/* button */}

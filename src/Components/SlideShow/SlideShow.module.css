@@ -1,5 +1,12 @@
 .title {
     color: white;
+    margin-bottom: 12px;
+}
+
+.title h2 {
+    font-size: 1.4rem;
+    margin: 0 0 8px;
+    padding-left: 4px;
 }
 
 /* Make wrapper stable */
@@ -18,7 +25,6 @@
     display: flex;
     align-items: center;
     height: 100%;
-    /* remove 130% */
 }
 
 /* Navigation buttons base style */
@@ -44,4 +50,39 @@
 .Row:hover :global(.swiper-button-next) {
     opacity: 1;
     pointer-events: auto;
+}
+
+@media (max-width: 1024px) {
+    .Row :global(.swiper) {
+        height: 220px;
+        padding: 0 32px;
+    }
+}
+
+@media (max-width: 768px) {
+    .title h2 {
+        font-size: 1.15rem;
+    }
+
+    .Row :global(.swiper) {
+        height: 170px;
+        padding: 0 12px;
+    }
+
+    .Row :global(.swiper-button-prev),
+    .Row :global(.swiper-button-next) {
+        opacity: 0.75;
+        pointer-events: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .title h2 {
+        font-size: 1.05rem;
+    }
+
+    .Row :global(.swiper) {
+        height: 150px;
+        padding: 0 4px;
+    }
 }

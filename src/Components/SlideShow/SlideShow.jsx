@@ -7,8 +7,7 @@ import { Navigation } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 
-function SlideShow({ title, Movies }) {
-  
+function SlideShow({ title, Movies, showRank = false, showProgress = false }) {
   return (
     <div className={styles.title}>
       <h2>{title}</h2>
@@ -27,11 +26,17 @@ function SlideShow({ title, Movies }) {
             1280: { slidesPerView: 5.2, spaceBetween: 20 },
           }}
         >
-          {Movies?.filter((movie) => movie?.poster_path || movie?.backdrop_path).map((movie) => (
-            <SwiperSlide key={movie.id}>
-              <MovieCard Movie={movie} />
-            </SwiperSlide>
-          ))}
+          {Movies?.filter((movie) => movie?.poster_path || movie?.backdrop_path).map(
+            (movie, index) => (
+              <SwiperSlide key={movie.id}>
+                <MovieCard
+                  Movie={movie}
+                  rank={showRank && index < 10 ? index + 1 : null}
+                  showProgress={showProgress}
+                />
+              </SwiperSlide>
+            )
+          )}
         </Swiper>
       </div>
     </div>
