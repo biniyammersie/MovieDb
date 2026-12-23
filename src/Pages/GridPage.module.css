@@ -1,0 +1,152 @@
+.page {
+  min-height: 72vh;
+  padding: 100px 4% 48px;
+  color: #fff;
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.langSelect {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.langBtn {
+  background: #242424;
+  color: #e5e5e5;
+  border: 1px solid #3f3f3f;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.langBtnActive,
+.langBtn:hover {
+  background: #e50914;
+  border-color: #e50914;
+  color: #fff;
+}
+
+.empty {
+  color: #aaa;
+  font-size: 1rem;
+  padding: 40px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.posterWrap {
+  position: relative;
+  border-radius: 6px;
+  overflow: hidden;
+  cursor: pointer;
+  aspect-ratio: 2 / 3;
+  background: #222;
+}
+
+.posterWrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.posterWrap:hover img {
+  transform: scale(1.05);
+}
+
+.cardActions {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  display: flex;
+  gap: 6px;
+}
+
+.iconBtn {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  background: rgba(20, 20, 20, 0.85);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.iconBtn:hover {
+  background: #e50914;
+  border-color: #e50914;
+}
+
+.cardTitle {
+  font-size: 0.9rem;
+  color: #e5e5e5;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 84px 16px 36px;
+  }
+
+  .title {
+    font-size: 1.45rem;
+  }
+
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(135px, 1fr));
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .page {
+    padding: 76px 12px 28px;
+  }
+
+  .title {
+    font-size: 1.25rem;
+  }
+
+  .langBtn {
+    padding: 6px 10px;
+    font-size: 0.82rem;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}
